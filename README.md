@@ -1,8 +1,10 @@
 
 <div align="center">
 
+<!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:0891b2&height=220&section=header&text=Navya%20Rayidi&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Engineer%20%7C%20AI%2FML%20Engineer&descAlignY=57&descSize=20&animation=fadeIn" width="100%"/>
 
+<!-- Animated Introduction -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+%40+ICE;Full+Stack+Engineer;Python+%7C+FastAPI+%7C+React.js;Generative+AI+%7C+Enterprise+Automation;Jenkins+%7C+CI%2FCD+%7C+OpenShift" alt="Typing SVG"/>
 
 ### 🚀 Building Intelligent Enterprise Applications @ Intercontinental Exchange (ICE)
@@ -128,15 +130,17 @@ const navya = {
 - Refactoring and restructuring existing codebases to improve modularity, scalability, and maintainability.
 - Developing automated evidence collection and control testing workflows.
 - Integrating enterprise platforms and centralized data sources.
-- Managing Jenkins jobs, build validation, and CI/CD pipelines using GitHub Actions and Artifactory.
-- Supporting containerized application deployments on Red Hat OpenShift.
+- Managing Jenkins jobs, troubleshooting build failures, and maintaining CI/CD pipelines.
+- Leveraging GitHub Actions and Artifactory for automated builds and release management.
+- Supporting containerized application deployments and environment configurations on Red Hat OpenShift.
+- Troubleshooting frontend, backend, database, and deployment issues.
 - Collaborating with Release Engineering, Platform Engineering, and cross-functional development teams.
 
 **Tech Stack:** Python · FastAPI · React.js · TypeScript · SQLAlchemy · SQL Server · Snowflake · Generative AI · Huey · Jenkins · GitHub Actions · Docker · Artifactory · OpenShift
 
 ### 🏥 Johnson & Johnson
 
-**Full Stack Developer | March 2026 – July 2026 | Hybrid, USA**
+**Full Stack Developer | January 2026 – July 2026 | Hybrid, USA**
 
 - Developed enterprise healthcare web and mobile applications using React.js and React Native.
 - Engineered offline-first patient data collection and synchronization systems.
@@ -146,7 +150,7 @@ const navya = {
 - Optimized database queries, caching strategies, and application performance.
 - Implemented real-time push notifications using Firebase Cloud Messaging.
 - Developed automated testing using Jest and React Testing Library.
-- Supported CI/CD pipelines and application releases across AWS, TestFlight, and Google Play.
+- Managed CI/CD pipelines and application releases across AWS, TestFlight, and Google Play.
 
 **Key Achievements:**
 
@@ -187,6 +191,7 @@ const navya = {
 - Optimized database queries and backend reliability.
 - Implemented unit and integration testing using Jest.
 - Supported AWS-based CI/CD pipelines and Agile development workflows.
+- Collaborated with cross-functional teams to translate business requirements into production-ready features.
 
 **Tech Stack:** React.js · React Native · Node.js · Express.js · MongoDB · Redux Toolkit · AWS · Jest
 
@@ -242,6 +247,8 @@ const navya = {
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=for-the-badge&logo=styledcomponents&logoColor=white)
+![Apollo](https://img.shields.io/badge/Apollo_GraphQL-311C87?style=for-the-badge&logo=apollographql&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -275,11 +282,13 @@ const navya = {
 ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
 ### 📚 Additional Technologies — Working Knowledge
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
